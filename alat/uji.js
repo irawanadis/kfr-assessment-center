@@ -17,6 +17,11 @@ const links=new Set();for(const h of ['#/','#/sim'])  {await p.goto(U+h);await p
 let kosong=[],rusak=0;for(const h of links){await p.evaluate(h=>location.hash=h,h);await p.waitForTimeout(150);const t=await p.evaluate(()=>[document.querySelector('main').innerText.length,[...document.images].filter(i=>i.complete&&i.src&&!i.naturalWidth).length]);if(t[0]<40)kosong.push(h);rusak+=t[1]}
 c('rute luring',!kosong.length&&!rusak&&links.size>10,links.size+' rute '+kosong+' rusak '+rusak);
 c('tanpa galat JS',!err.length,err.slice(0,3));c('tanpa permintaan keluar',!luar.length,luar.slice(0,3));c('tanpa 404',!r404.length,r404.slice(0,3));
+// bahasa dan ukuran huruf, masih luring
+await p.goto(U+'#/i/bbs');const fz=()=>p.evaluate(()=>[document.documentElement.dataset.fs,getComputedStyle(document.body).fontSize]+'');const F=[await fz()];for(let i=0;i<3;i++){await p.click('#bfs');F.push(await fz())}
+c('tiga ukuran huruf',F[0].startsWith('k')&&F[0]===F[3]&&new Set(F).size===3,F.join(' '));
+await p.click('#bfs');await Promise.all([p.waitForNavigation(),p.click('#blg')]);await p.waitForSelector('#app h1');const e1=await p.evaluate(()=>[document.documentElement.lang,document.querySelector('.tabs button').textContent,location.hash,document.documentElement.dataset.fs]+'');
+c('pindah ke Inggris',e1==='en,Examination,#/i/bbs,s',e1);await Promise.all([p.waitForNavigation(),p.click('#blg')]);await p.waitForSelector('#app h1');c('kembali ke Indonesia',await p.evaluate(()=>document.documentElement.lang+document.querySelector('.tabs button').textContent)==='idPemeriksaan');
 // cache wiped by another app, server back => refilled
 await new Promise(r=>srv.listen(8123,r));await p.evaluate(async()=>{for(const k of await caches.keys())await caches.delete(k)});await p.reload();await p.waitForFunction(async()=>{let n=0;for(const k of await caches.keys())n+=(await(await caches.open(k)).keys()).length;return n===334},null,{timeout:60000});c('cache pulih setelah dihapus',true);
 // update keeps localStorage and shows notice

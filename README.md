@@ -4,6 +4,10 @@ Web app pemeriksaan dan skoring kedokteran fisik dan rehabilitasi. Bisa dipasang
 
 **Alat bantu belajar dan pencatatan, bukan alat diagnosis.** Isinya belum ditelaah oleh dokter spesialis.
 
+## Bahasa dan ukuran huruf
+
+Tombol **ID EN** mengganti seluruh portal ke bahasa Indonesia atau Inggris. Tombol **A** mengganti ukuran huruf: kecil (bawaan di HP), sedang, dan besar. Kedua pilihan tersimpan di perangkat. Simpan dulu isian yang sedang dikerjakan sebelum mengganti bahasa, karena halaman dimuat ulang. Terjemahan Inggris belum ditelaah penerjemah medis.
+
 ## Data
 
 Semua isian disimpan hanya di peramban perangkat ini. Tidak ada data yang dikirim ke server. Jangan menulis nama, nomor rekam medis, atau identitas lain. Data dapat dihapus dengan tombol **Hapus semua data** di portal, dan ikut hilang bila data situs di peramban dibersihkan.

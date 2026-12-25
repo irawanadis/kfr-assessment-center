@@ -19,8 +19,8 @@ s=s[:i]+'''<script>
 if('serviceWorker'in navigator&&location.protocol!=='file:'){
  const lama=!!navigator.serviceWorker.controller;
  navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(()=>navigator.serviceWorker.ready).then(r=>{if(navigator.onLine)r.active.postMessage('gambar')}).catch(()=>{});
- navigator.serviceWorker.addEventListener('message',e=>{if(e.data==='lengkap'&&!localStorage.getItem('kfr-luring')){try{localStorage.setItem('kfr-luring','1')}catch(x){}toast('Portal siap dipakai tanpa internet')}});
- if(lama)navigator.serviceWorker.addEventListener('controllerchange',()=>toast('Versi baru siap. Tutup lalu buka lagi portal ini'));
+ navigator.serviceWorker.addEventListener('message',e=>{if(e.data==='lengkap'&&!localStorage.getItem('kfr-luring')){try{localStorage.setItem('kfr-luring','1')}catch(x){}toast(tr('Portal siap dipakai tanpa internet','The portal now works offline'))}});
+ if(lama)navigator.serviceWorker.addEventListener('controllerchange',()=>toast(tr('Versi baru siap. Tutup lalu buka lagi portal ini','A new version is ready. Close and reopen this portal')));
 }
 </script>
 '''+s[i:]
