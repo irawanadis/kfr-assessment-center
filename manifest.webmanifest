@@ -1,0 +1,30 @@
+{
+ "id": "./",
+ "name": "KFR Clinical Assessment & Scoring Center",
+ "short_name": "KFR Asesmen",
+ "description": "Pemeriksaan dan skoring kedokteran fisik dan rehabilitasi. Alat bantu belajar, bukan diagnosis.",
+ "lang": "id",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#e8f0f3",
+ "theme_color": "#0b5c74",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

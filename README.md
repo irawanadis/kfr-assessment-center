@@ -1,0 +1,36 @@
+# KFR Clinical Assessment & Scoring Center
+
+Web app pemeriksaan dan skoring kedokteran fisik dan rehabilitasi. Bisa dipasang di layar utama HP dan dipakai tanpa internet setelah dibuka sekali sampai selesai mengunduh (sekitar 15 MB).
+
+**Alat bantu belajar dan pencatatan, bukan alat diagnosis.** Isinya belum ditelaah oleh dokter spesialis.
+
+## Data
+
+Semua isian disimpan hanya di peramban perangkat ini. Tidak ada data yang dikirim ke server. Jangan menulis nama, nomor rekam medis, atau identitas lain. Data dapat dihapus dengan tombol **Hapus semua data** di portal, dan ikut hilang bila data situs di peramban dibersihkan.
+
+Portal di `<nama>.github.io` berbagi ruang penyimpanan peramban dengan aplikasi lain di alamat `<nama>.github.io` yang sama.
+
+## Memasang di HP
+
+- Android (Chrome): menu tiga titik, lalu **Tambahkan ke layar utama** atau **Instal aplikasi**.
+- iPhone (Safari): tombol Bagikan, lalu **Tambah ke Layar Utama**.
+
+## Isi folder
+
+| Berkas | Isi |
+|---|---|
+| `index.html` | Seluruh portal tanpa gambar |
+| `img/` | Gambar materi |
+| `sw.js` | Pengatur pemakaian tanpa internet dan pembaruan |
+| `manifest.webmanifest`, `icons/` | Nama dan ikon aplikasi |
+| `alat/buat.py` | Membuat semua berkas di atas dari portal satu berkas |
+| `alat/uji.js` | Uji pemasangan, pemakaian luring, dan pembaruan |
+
+## Memperbarui
+
+```
+python3 alat/buat.py Portal_KFR_Assessment_Center.html . alat/ikon-512.png
+node alat/uji.js "$PWD"
+```
+
+`buat.py` memerlukan Pillow, `uji.js` memerlukan Playwright. Nomor versi di `sw.js` berubah sendiri mengikuti isi, sehingga HP yang sudah memasang akan mendapat versi baru.
