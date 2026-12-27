@@ -8,6 +8,10 @@ Web app pemeriksaan dan skoring kedokteran fisik dan rehabilitasi. Bisa dipasang
 
 Tombol **ID EN** mengganti seluruh portal ke bahasa Indonesia atau Inggris. Tombol **A** mengganti ukuran huruf: kecil (bawaan di HP), sedang, dan besar. Kedua pilihan tersimpan di perangkat. Simpan dulu isian yang sedang dikerjakan sebelum mengganti bahasa, karena halaman dimuat ulang. Terjemahan Inggris belum ditelaah penerjemah medis.
 
+## Laboratorium 3D
+
+Delapan belas simulasi yang bisa diputar, digerakkan, dan diubah, misalnya siklus jalan, tes ligamen lutut, ortosis, kursi roda, fase menelan, latihan napas, dan uji latih. Buka dari beranda, bagian **Laboratorium 3D**, atau dari halaman instrumen terkait. Enam belas simulasi memakai model 3D, dua memakai gambar potongan (menelan dan kandung kemih). Bentuk dan geraknya disederhanakan untuk belajar.
+
 ## Data
 
 Semua isian disimpan hanya di peramban perangkat ini. Tidak ada data yang dikirim ke server. Jangan menulis nama, nomor rekam medis, atau identitas lain. Data dapat dihapus dengan tombol **Hapus semua data** di portal, dan ikut hilang bila data situs di peramban dibersihkan.
