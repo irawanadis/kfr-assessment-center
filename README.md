@@ -10,7 +10,7 @@ Tombol **ID EN** mengganti seluruh portal ke bahasa Indonesia atau Inggris. Tomb
 
 ## Laboratorium 3D
 
-Delapan belas simulasi yang bisa diputar, digerakkan, dan diubah, misalnya siklus jalan, tes ligamen lutut, ortosis, kursi roda, fase menelan, latihan napas, dan uji latih. Buka dari beranda, bagian **Laboratorium 3D**, atau dari halaman instrumen terkait. Enam belas simulasi memakai model 3D, dua memakai gambar potongan (menelan dan kandung kemih). Bentuk dan geraknya disederhanakan untuk belajar.
+Delapan belas simulasi yang bisa diputar, digerakkan, dan diubah, misalnya siklus jalan, tes ligamen lutut, ortosis, kursi roda, fase menelan, latihan napas, dan uji latih. Buka dari beranda, baris **Laboratorium 3D** di bawah daftar kategori, atau dari halaman instrumen terkait. Enam belas simulasi memakai model 3D, dua memakai gambar potongan (menelan dan kandung kemih). Bentuk dan geraknya disederhanakan untuk belajar.
 
 ## Data
 
