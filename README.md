@@ -8,6 +8,10 @@ Web app pemeriksaan dan skoring kedokteran fisik dan rehabilitasi. Bisa dipasang
 
 Tombol **ID EN** mengganti seluruh portal ke bahasa Indonesia atau Inggris. Tombol **A** mengganti ukuran huruf: kecil (bawaan di HP), sedang, dan besar. Kedua pilihan tersimpan di perangkat. Simpan dulu isian yang sedang dikerjakan sebelum mengganti bahasa, karena halaman dimuat ulang. Terjemahan Inggris belum ditelaah penerjemah medis.
 
+## Isi
+
+246 instrumen, termasuk ISNCSCI dan AIS, SCIM III, WISCI II, NIHSS, mRS, ARAT, GCS, CRS-R, FOIS, dan SARA. Hasil ISNCSCI adalah alat bantu belajar. Untuk dokumen resmi, pakai lembar kerja ASIA.
+
 ## Laboratorium 3D
 
 Delapan belas simulasi yang bisa diputar, digerakkan, dan diubah, misalnya siklus jalan, tes ligamen lutut, ortosis, kursi roda, fase menelan, latihan napas, dan uji latih. Buka dari beranda, baris **Laboratorium 3D** di bawah daftar kategori, atau dari halaman instrumen terkait. Enam belas simulasi memakai model 3D, dua memakai gambar potongan (menelan dan kandung kemih). Bentuk dan geraknya disederhanakan untuk belajar.
@@ -17,6 +21,12 @@ Delapan belas simulasi yang bisa diputar, digerakkan, dan diubah, misalnya siklu
 Semua isian disimpan hanya di peramban perangkat ini. Tidak ada data yang dikirim ke server. Jangan menulis nama, nomor rekam medis, atau identitas lain. Data dapat dihapus dengan tombol **Hapus semua data** di portal, dan ikut hilang bila data situs di peramban dibersihkan.
 
 Portal di `<nama>.github.io` berbagi ruang penyimpanan peramban dengan aplikasi lain di alamat `<nama>.github.io` yang sama.
+
+## Tampilan
+
+Warna senja (plum, magenta, jingga, dan mint) sama dengan situs OSCE KFR Arsip. Halaman berpindah dengan geseran seperti di iOS. Bila perangkat memakai pengaturan kurangi gerakan, geseran ini mati.
+
+Ikon: [Phosphor Icons](https://github.com/phosphor-icons/core), lisensi MIT, Copyright (c) 2023 Phosphor Icons. Huruf judul: Schibsted Grotesk, SIL Open Font License 1.1, Copyright 2023 The Schibsted-Grotesk Project Authors. Teks lengkap ada di `LISENSI-pihak-ketiga.txt`.
 
 ## Memasang di HP
 
