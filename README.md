@@ -22,6 +22,12 @@ Semua isian disimpan hanya di peramban perangkat ini. Tidak ada data yang dikiri
 
 Portal di `<nama>.github.io` berbagi ruang penyimpanan peramban dengan aplikasi lain di alamat `<nama>.github.io` yang sama.
 
+## Tampilan
+
+Warna senja (plum, magenta, jingga, dan mint) sama dengan situs OSCE KFR Arsip. Halaman berpindah dengan geseran seperti di iOS. Bila perangkat memakai pengaturan kurangi gerakan, geseran ini mati.
+
+Ikon: [Phosphor Icons](https://github.com/phosphor-icons/core), lisensi MIT, Copyright (c) 2023 Phosphor Icons. Huruf judul: Schibsted Grotesk, SIL Open Font License 1.1, Copyright 2023 The Schibsted-Grotesk Project Authors. Teks lengkap ada di `LISENSI-pihak-ketiga.txt`.
+
 ## Memasang di HP
 
 - Android (Chrome): menu tiga titik, lalu **Tambahkan ke layar utama** atau **Instal aplikasi**.

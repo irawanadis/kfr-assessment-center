@@ -10,8 +10,8 @@ for k,v in im.items():
 s=s[:m.start(2)]+json.dumps(peta,separators=(',',':'))+s[m.end(2):]
 A=Image.open(ikon).convert('RGBA')
 for n in(192,512): A.resize((n,n),Image.LANCZOS).save(out/f'icons/icon-{n}.png',optimize=True)
-w=A.getpixel((256,24));M=Image.new('RGBA',(512,512),w if w[3]==255 else (11,92,116,255));t=A.resize((400,400),Image.LANCZOS);M.paste(t,(56,56),t);M.convert('RGB').save(out/'icons/maskable-512.png',optimize=True)
-(out/'manifest.webmanifest').write_text(json.dumps({'id':'./','name':'KFR Clinical Assessment & Scoring Center','short_name':'KFR Asesmen','description':'Pemeriksaan dan skoring kedokteran fisik dan rehabilitasi. Alat bantu belajar, bukan diagnosis.','lang':'id','start_url':'./','scope':'./','display':'standalone','background_color':'#e8f0f3','theme_color':'#0b5c74','icons':[{'src':'icons/icon-192.png','sizes':'192x192','type':'image/png'},{'src':'icons/icon-512.png','sizes':'512x512','type':'image/png'},{'src':'icons/maskable-512.png','sizes':'512x512','type':'image/png','purpose':'maskable'}]},ensure_ascii=False,indent=1),encoding='utf-8')
+shutil.copy(pathlib.Path(ikon).with_name('ikon-maskable-512.png'),out/'icons/maskable-512.png')
+(out/'manifest.webmanifest').write_text(json.dumps({'id':'./','name':'KFR Clinical Assessment & Scoring Center','short_name':'KFR Asesmen','description':'Pemeriksaan dan skoring kedokteran fisik dan rehabilitasi. Alat bantu belajar, bukan diagnosis.','lang':'id','start_url':'./','scope':'./','display':'standalone','background_color':'#f8f1f5','theme_color':'#271438','icons':[{'src':'icons/icon-192.png','sizes':'192x192','type':'image/png'},{'src':'icons/icon-512.png','sizes':'512x512','type':'image/png'},{'src':'icons/maskable-512.png','sizes':'512x512','type':'image/png','purpose':'maskable'}]},ensure_ascii=False,indent=1),encoding='utf-8')
 a='<link rel="icon"';assert s.count(a)==1
 s=s.replace(a,'<link rel="manifest" href="manifest.webmanifest"><meta name="robots" content="noindex"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="KFR Asesmen">'+a)
 i=s.rindex('</body>')
