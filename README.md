@@ -12,6 +12,8 @@ Tombol **ID EN** mengganti seluruh portal ke bahasa Indonesia atau Inggris. Tomb
 
 246 instrumen, termasuk ISNCSCI dan AIS, SCIM III, WISCI II, NIHSS, mRS, ARAT, GCS, CRS-R, FOIS, dan SARA. Hasil ISNCSCI adalah alat bantu belajar. Untuk dokumen resmi, pakai lembar kerja ASIA.
 
+184 instrumen mempunyai rujukan bernomor halaman ke Braddom edisi 7 dan Kisner edisi 7 di tab Referensi. Isi buku tidak disalin, hanya nomor halaman dan topiknya.
+
 ## Laboratorium 3D
 
 Delapan belas simulasi yang bisa diputar, digerakkan, dan diubah, misalnya siklus jalan, tes ligamen lutut, ortosis, kursi roda, fase menelan, latihan napas, dan uji latih. Buka dari beranda, baris **Laboratorium 3D** di bawah daftar kategori, atau dari halaman instrumen terkait. Enam belas simulasi memakai model 3D, dua memakai gambar potongan (menelan dan kandung kemih). Bentuk dan geraknya disederhanakan untuk belajar.
