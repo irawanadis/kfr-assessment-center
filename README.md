@@ -12,7 +12,7 @@ Tombol **ID EN** mengganti seluruh portal ke bahasa Indonesia atau Inggris. Tomb
 
 246 instrumen, termasuk ISNCSCI dan AIS, SCIM III, WISCI II, NIHSS, mRS, ARAT, GCS, CRS-R, FOIS, dan SARA. Hasil ISNCSCI adalah alat bantu belajar. Untuk dokumen resmi, pakai lembar kerja ASIA.
 
-184 instrumen mempunyai rujukan bernomor halaman ke Braddom edisi 7 dan Kisner edisi 7 di tab Referensi. Isi buku tidak disalin, hanya nomor halaman dan topiknya.
+196 instrumen mempunyai letak rujukan di sembilan buku acuan pada tab Referensi: Braddom edisi 7, Kisner edisi 7, Cuccurullo edisi 4, ACSM edisi 12, Cameron edisi 6, Gross edisi 4, 3-Minute Exam, serta dua buku PERDOSRI (2012 dan 2014). Pada 23 instrumen, tab Interpretasi menampilkan angka tiap buku berdampingan. Isi buku tidak disalin, hanya letak, topik, dan ringkasan angkanya.
 
 ## Laboratorium 3D
 
